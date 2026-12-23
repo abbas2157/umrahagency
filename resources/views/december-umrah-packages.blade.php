@@ -1,9 +1,9 @@
 @extends('layouts.master')
 @section('meta')
-<title>December Umrah Packages from Pakistan 2026</title>
+<title>December Umrah Packages from Pakistan 2027</title>
 <meta name="description" content="Book December Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa & transport. Limited slots—reserve now!">
 <link rel="canonical" href="https://umrahagency.pk/december-umrah-packages.html" />
-@section('og_title', 'December Umrah Packages from Pakistan 2026')
+@section('og_title', 'December Umrah Packages from Pakistan 2027')
 @section('og_description', 'Book December Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa & transport. Limited slots—reserve now!')
 @section('og_url', 'https://umrahagency.pk/december-umrah-packages.html')
 @endsection
@@ -20,7 +20,7 @@
   "@id": "https://umrahagency.pk/december-umrah-packages.html#decemberumrah",
   "name": "December Umrah Packages from Pakistan",
   "url": "https://umrahagency.pk/december-umrah-packages.html",
-  "description": "Explore specially crafted December Umrah packages with Umrah Agency Pakistan, offering affordable and convenient pilgrimage options from Pakistan. Choose from 3 star, 4 star, and 5 star hotel packages with return flights, visa processing, ground transport, and guided support. Our December Umrah deals provide comfortable stays in Makkah and Madinah, ideal weather, and flexible durations from 7 to 14 nights. Whether you seek budget-friendly Umrah packages or premium all-inclusive deals, Umrah Agency Pakistan ensures a smooth, spiritually fulfilling journey. Book your December Umrah 2026 package today and experience a peaceful pilgrimage with expert travel assistance every step of the way.",
+  "description": "Explore specially crafted December Umrah packages with Umrah Agency Pakistan, offering affordable and convenient pilgrimage options from Pakistan. Choose from 3 star, 4 star, and 5 star hotel packages with return flights, visa processing, ground transport, and guided support. Our December Umrah deals provide comfortable stays in Makkah and Madinah, ideal weather, and flexible durations from 7 to 14 nights. Whether you seek budget-friendly Umrah packages or premium all-inclusive deals, Umrah Agency Pakistan ensures a smooth, spiritually fulfilling journey. Book your December Umrah 2027 package today and experience a peaceful pilgrimage with expert travel assistance every step of the way.",
   "provider": {
     "@type": "TravelAgency",
     "@id": "https://umrahagency.pk/#travelagency",
@@ -92,7 +92,7 @@
     <div class="banner">
         <img src="{{asset('assets/media/pages/home-page-banner-for-haditours-1.webp')}}" class="img-fluid" alt="Banner Image">
         <div class="banner-text">
-            <h1>December Umrah Packages</h1>
+            <h1>December Umrah Packages 2027</h1>
         </div>
     </div>
     <div class="searchEngine" id="packageInquiry">
@@ -515,7 +515,54 @@
 
         <p>December provides the perfect setting to fully immerse yourself in this spiritual experience without distractions.</p>
 
-        <h3>Final Thoughts</h3>
+        
+        <h2>December Umrah Packages 2027 from Pakistan – Prices, Hotels and Durations</h2>
+
+        <p>Our December Umrah packages 2027 are available in 7, 10, 12 and 14 nights options with 3 star, 4 star and 5 star hotels in Makkah and Madinah. Every all-inclusive package covers Umrah visa, return air ticket, hotel stay and transport between Jeddah, Makkah and Madinah. You can choose a package according to your budget and family size, and our team will guide you on the best dates.</p>
+
+        <ul>
+            <li><strong>3 Star December Umrah Package:</strong> budget friendly option for pilgrims who want a simple and comfortable stay. See the <a href="{{ route('umrahDetail', ['slug' => '3-star-7-nights-umrah-package']) }}">3 Star 7 Nights package</a> and <a href="{{ route('umrahDetail', ['slug' => '3-star-10-nights-umrah-package']) }}">3 Star 10 Nights package</a>.</li>
+            <li><strong>4 Star December Umrah Package:</strong> better hotels closer to the Haram, popular with families. See the <a href="{{ route('umrahDetail', ['slug' => '4-star-7-nights-december-umrah-package']) }}">4 Star 7 Nights</a>, <a href="{{ route('umrahDetail', ['slug' => '4-star-10-nights-december-umrah-package']) }}">4 Star 10 Nights</a> and <a href="{{ route('umrahDetail', ['slug' => '4-star-14-nights-december-umrah-package']) }}">4 Star 14 Nights</a> December packages.</li>
+            <li><strong>5 Star December Umrah Package:</strong> walking distance hotels for elderly parents and pilgrims who want maximum comfort. See the <a href="{{ route('umrahDetail', ['slug' => '7-nights-5-star-umrah-package']) }}">5 Star 7 Nights</a> and <a href="{{ route('umrahDetail', ['slug' => '5-star-14-nights-family-umrah-package1']) }}">5 Star 14 Nights Family</a> packages.</li>
+        </ul>
+
+        <p>Package prices depend on airline fares, hotel category and travel dates. December 2027 prices are confirmed at the time of booking, so please <a href="{{ route('contactUs') }}">contact our team</a> for the latest rate.</p>
+
+        <h3>Winter Umrah 2027 – Weather in Makkah and Madinah in December</h3>
+
+        <p>December is the coolest month for Umrah. Daytime temperature in Makkah usually stays around 20°C to 30°C, while Madinah is cooler, especially at night and early morning. This pleasant weather makes Tawaf, Sa'i and Ziyarat much easier for elderly pilgrims and children. Pack a light jacket or shawl for Madinah and for the air-conditioned areas of both Haramain.</p>
+
+        <h3>December Umrah 2027 with School Winter Holidays</h3>
+
+        <p>Schools in Pakistan close for winter vacations in late December, and overseas Pakistanis also get Christmas and New Year holidays. This is why winter Umrah packages and Christmas Umrah packages are very popular with families. Dates around the last two weeks of December fill up first, so we suggest planning your December 2027 Umrah early to get your preferred hotels and flights.</p>
+
+        <h3>December Umrah Packages from Lahore, Karachi, Islamabad and Other Cities</h3>
+
+        <p>We arrange December Umrah tickets and packages from all major airports of Pakistan, including Lahore, Karachi, Islamabad, Peshawar, Multan, Faisalabad and Sialkot. Pilgrims from Lahore can also visit our office in Johar Town. Read more about our <a href="{{ route('lahoreUmrah') }}">Umrah packages from Lahore</a>.</p>
+
+        <h3>Umrah Visa for December 2027</h3>
+
+        <p>Your Umrah visa is processed by our team as part of the package. Pakistani passport holders apply through a licensed Umrah operator, and the visa is issued together with hotel booking, transport and mandatory health insurance. Normally the visa takes a few working days once documents are complete. You need a passport valid for at least six months, a CNIC, recent photographs and your confirmed travel dates. Learn more on our <a href="{{ route('umrahVisa') }}">Umrah visa page</a>.</p>
+
+        <h3>December Umrah 2027 – Quick Answers</h3>
+
+        <p><strong>How much is a December Umrah package 2027 from Pakistan?</strong><br>
+        The price depends on the number of nights, hotel category and airline. Our December packages start from 3 star options and go up to 5 star family packages. Contact us with your travel dates for an exact quote.</p>
+
+        <p><strong>Which is better, 3 star or 5 star December Umrah package?</strong><br>
+        A 3 star package is suitable if you are comfortable walking or using shuttle service. A 5 star package is better for elderly parents, families with small children and anyone who wants a hotel near the Haram.</p>
+
+        <p><strong>Is December a good time for Umrah with family?</strong><br>
+        Yes. The weather is cool, school winter holidays fall in late December, and families can perform Umrah together comfortably.</p>
+
+        <p><strong>Can I book a 10 days or 14 days December Umrah package?</strong><br>
+        Yes. We offer 7, 10, 12 and 14 nights December Umrah packages, and we can also customise the number of nights in Makkah and Madinah.</p>
+
+        <p><strong>Do you offer cheap December Umrah packages with flights?</strong><br>
+        Yes. All our December Umrah packages are all-inclusive with return flights, visa, hotels and transport. Booking early usually gives better fares.</p>
+
+
+<h3>Final Thoughts</h3>
 
         <p>With rising demand every year, December Umrah packages have become one of the most sought-after travel options for pilgrims from Pakistan. Whether you are searching for affordable December Umrah packages, exploring cheap December Umrah packages, or aiming to find the best December Umrah packages, careful planning is the key to a successful journey.</p>
 

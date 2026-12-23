@@ -1,9 +1,9 @@
 @extends('layouts.master')
 @section('meta')
-<title>Ramazan Umrah Packages 2026 from Pakistan | Best Deals</title>
+<title>Ramadan Umrah Packages 2027 from Pakistan | Ramzan Umrah Deals</title>
 <meta name="description" content="Ramazan Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa and transport for a blessed spiritual journey.">
 <link rel="canonical" href="https://umrahagency.pk/umrah-in-ramadan.html" />
-@section('og_title', 'Ramazan Umrah Packages 2026 from Pakistan | Best Deals')
+@section('og_title', 'Ramazan Umrah Packages 2027 from Pakistan | Best Deals')
 @section('og_description', 'Ramazan Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa and transport for a blessed spiritual journey.')
 @section('og_url', 'https://umrahagency.pk/umrah-in-ramadan.html')
 @endsection
@@ -17,30 +17,30 @@
     {
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://umrahagency.pk/ramadan-umrah-packages.html#ramadanumrah2026",
-        "name": "Ramadan Umrah Packages 2026 from Pakistan",
+        "@id": "https://umrahagency.pk/ramadan-umrah-packages.html#ramadanumrah2027",
+        "name": "Ramadan Umrah Packages 2027 from Pakistan",
         "url": "https://umrahagency.pk/ramadan-umrah-packages.html",
-        "description": "Explore a range of all-inclusive Ramadan Umrah packages 2026 from Pakistan with Umrah Agency Pakistan, offering 3-star stay options with flights, Umrah visas, hotels in Makkah & Madinah, and transfers. Choose from multiple night durations to suit your travel plans during the blessed month of Ramadan.",
+        "description": "Explore a range of all-inclusive Ramadan Umrah packages 2027 from Pakistan with Umrah Agency Pakistan, offering 3-star stay options with flights, Umrah visas, hotels in Makkah & Madinah, and transfers. Choose from multiple night durations to suit your travel plans during the blessed month of Ramadan.",
         "provider": {
             "@type": "TravelAgency",
             "@id": "https://umrahagency.pk/#travelagency",
             "name": "Umrah Agency Pakistan",
             "url": "https://umrahagency.pk/"
         },
-        "serviceType": "Ramadan Umrah Packages 2026",
+        "serviceType": "Ramadan Umrah Packages 2027",
         "areaServed": {
             "@type": "Country",
             "name": "Pakistan"
         },
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
-            "name": "Ramadan Umrah Packages 2026",
+            "name": "Ramadan Umrah Packages 2027",
             "@id": "https://umrahagency.pk/ramadan-umrah-packages.html#catalog",
             "itemListElement": [{
                     "@type": "AggregateOffer",
-                    "name": "3-Star 7 Nights Ramadan Umrah Package 2026",
+                    "name": "3-Star 7 Nights Ramadan Umrah Package 2027",
                     "url": "https://umrahagency.pk/ramadan-umrah-packages.html#3star7",
-                    "description": "3-star Ramadan Umrah Package 2026: 3 nights in Makkah and 4 nights in Madinah with flights, visa, hotel and transfers included.",
+                    "description": "3-star Ramadan Umrah Package 2027: 3 nights in Makkah and 4 nights in Madinah with flights, visa, hotel and transfers included.",
                     "priceCurrency": "PKR",
                     "lowPrice": 225000,
                     "highPrice": 225000,
@@ -48,14 +48,14 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 7 Nights Ramadan Umrah Package 2026"
+                        "name": "3-Star 7 Nights Ramadan Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "3-Star 10 Nights Ramadan Umrah Package 2026",
+                    "name": "3-Star 10 Nights Ramadan Umrah Package 2027",
                     "url": "https://umrahagency.pk/ramadan-umrah-packages.html#3star10",
-                    "description": "3-star Ramadan Umrah Package 2026: 5 nights in Makkah and 5 nights in Madinah with flights, visa, hotel and transfers included.",
+                    "description": "3-star Ramadan Umrah Package 2027: 5 nights in Makkah and 5 nights in Madinah with flights, visa, hotel and transfers included.",
                     "priceCurrency": "PKR",
                     "lowPrice": 245000,
                     "highPrice": 245000,
@@ -63,14 +63,14 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 10 Nights Ramadan Umrah Package 2026"
+                        "name": "3-Star 10 Nights Ramadan Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "3-Star 12 Nights Ramadan Umrah Package 2026",
+                    "name": "3-Star 12 Nights Ramadan Umrah Package 2027",
                     "url": "https://umrahagency.pk/ramadan-umrah-packages.html#3star12",
-                    "description": "3-star Ramadan Umrah Package 2026: 6 nights in Makkah and 6 nights in Madinah with flights, visa, hotel and transfers included.",
+                    "description": "3-star Ramadan Umrah Package 2027: 6 nights in Makkah and 6 nights in Madinah with flights, visa, hotel and transfers included.",
                     "priceCurrency": "PKR",
                     "lowPrice": 265000,
                     "highPrice": 265000,
@@ -78,14 +78,14 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 12 Nights Ramadan Umrah Package 2026"
+                        "name": "3-Star 12 Nights Ramadan Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "3-Star 14 Nights Ramadan Umrah Package 2026",
+                    "name": "3-Star 14 Nights Ramadan Umrah Package 2027",
                     "url": "https://umrahagency.pk/ramadan-umrah-packages.html#3star14",
-                    "description": "3-star Ramadan Umrah Package 2026: 7 nights in Makkah and 7 nights in Madinah with flights, visa, hotel and transfers included.",
+                    "description": "3-star Ramadan Umrah Package 2027: 7 nights in Makkah and 7 nights in Madinah with flights, visa, hotel and transfers included.",
                     "priceCurrency": "PKR",
                     "lowPrice": 285000,
                     "highPrice": 285000,
@@ -93,7 +93,7 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 14 Nights Ramadan Umrah Package 2026"
+                        "name": "3-Star 14 Nights Ramadan Umrah Package 2027"
                     }
                 }
             ]
@@ -106,7 +106,7 @@
     <div class="banner">
         <img src="{{asset('assets/media/pages/home-page-banner-for-haditours-1.webp')}}" class="img-fluid" alt="Ramadan Umrah Packages Banner - Umrah Agency Pakistan">
         <div class="banner-text">
-            <h1>Ramazan Umrah Packages</h1>
+            <h1>Ramadan Umrah Packages 2027</h1>
         </div>
     </div>
     <div class="searchEngine" id="packageInquiry">
@@ -661,7 +661,47 @@
 
         <p>For many, this journey becomes one of the most important and memorable experiences of their lives.</p>
 
-        <h3>Final Thoughts</h3>
+        
+        <h2>Ramadan Umrah Packages 2027 from Pakistan – Dates and Planning</h2>
+
+        <p>Ramadan 2027 is expected to begin around 8 February 2027, and Eid ul Fitr is expected around 9 March 2027, subject to moon sighting. The last ten nights (last Ashra), when pilgrims seek Laylatul Qadr, are expected from around 28 February to 8 March 2027. Hotels near the Haram fill up first for these dates, so Ramzan Umrah packages 2027 should be planned well in advance.</p>
+
+        <h3>Ramadan Umrah Packages 2027 – 10, 15 and 21 Days</h3>
+
+        <ul>
+            <li><strong>10 Days Ramadan Umrah Package:</strong> suitable for working people who want to spend part of Ramadan in Makkah and Madinah.</li>
+            <li><strong>15 Days Ramadan Umrah Package:</strong> available in economy, economy plus and standard categories, a balanced option for families.</li>
+            <li><strong>21 Days Ramadan Umrah Package:</strong> covers the full last Ashra and Eid, best for pilgrims who want to do Itikaf or spend the most blessed nights in the Haram.</li>
+            <li><strong>Last Ashra Umrah Package 2027:</strong> focused on the last ten nights of Ramadan, with hotels close to Masjid al-Haram.</li>
+        </ul>
+
+        <h3>Economy, Standard and 5 Star Ramadan Umrah Packages</h3>
+
+        <p>Our economy Ramadan Umrah package keeps the cost low with comfortable hotels and shuttle service. Standard packages offer hotels closer to the Haram, while 5 star Ramadan Umrah packages provide walking-distance hotels with Suhoor and Iftar options, ideal for elderly parents.</p>
+
+        <h3>Ramadan Umrah Packages from Lahore, Karachi, Islamabad and Peshawar</h3>
+
+        <p>We arrange Ramadan Umrah packages from Lahore, Karachi, Islamabad, Peshawar, Multan and other cities of Pakistan. Pilgrims from Lahore can visit our Johar Town office, and pilgrims from Peshawar and other cities can book completely on WhatsApp. See also our <a href="{{ route('lahoreUmrah') }}">Umrah packages from Lahore</a> and <a href="{{ route('umrahVisa') }}">Umrah visa services</a>.</p>
+
+        <h3>Ramadan Umrah 2027 – Quick Answers</h3>
+
+        <p><strong>When does Ramadan 2027 start?</strong><br>
+        Ramadan 2027 is expected to start around 8 February 2027, depending on moon sighting in Saudi Arabia.</p>
+
+        <p><strong>Why are Ramadan Umrah packages more expensive?</strong><br>
+        Demand for hotels and flights is highest in Ramadan, especially in the last ten nights, so prices are higher than in other months. Early booking helps you get better rates.</p>
+
+        <p><strong>Which Ramadan Umrah package is best for the last Ashra?</strong><br>
+        A 15 or 21 days package that covers the last ten nights, or a dedicated last Ashra package with a hotel close to the Haram, is the best choice.</p>
+
+        <p><strong>Can I stay in Makkah for Eid ul Fitr 2027?</strong><br>
+        Yes. Our 21 days Ramadan packages can include Eid ul Fitr in Makkah or Madinah. Tell us your preference at the time of booking.</p>
+
+        <p><strong>Do you offer Ramadan Umrah packages from Peshawar?</strong><br>
+        Yes, we offer 10, 15 and 21 days Ramadan Umrah packages for pilgrims from Peshawar and all other cities of Pakistan.</p>
+
+
+<h3>Final Thoughts</h3>
 
         <p>Every year, thousands of pilgrims search for Ramadan Umrah packages to fulfill their spiritual goals during the holiest month. Whether you are considering affordable Ramadan Umrah packages, exploring cheap Ramadan Umrah packages, or looking for the best Ramadan Umrah packages, careful planning is essential.</p>
 

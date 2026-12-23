@@ -1,9 +1,9 @@
 @extends('layouts.master')
 @section('meta')
-<title>Easter Umrah Packages 2026 from Pakistan</title>
+<title>Easter Umrah Packages 2027 from Pakistan</title>
 <meta name="description" content="Book Easter Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa & transport for a smooth spiritual journey.">
 <link rel="canonical" href="https://umrahagency.pk/easter-umrah-packages.html" />
-@section('og_title', 'Easter Umrah Packages 2026 from Pakistan')
+@section('og_title', 'Easter Umrah Packages 2027 from Pakistan')
 @section('og_description', 'Book Easter Umrah packages from Pakistan at affordable prices. All-inclusive deals with flights, hotels, visa & transport for a smooth spiritual journey.')
 @section('og_url', 'https://umrahagency.pk/easter-umrah-packages.html')
 @endsection
@@ -18,28 +18,28 @@
     {
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://umrahagency.pk/easter-umrah-packages.html#easterumrah2026",
-        "name": "Easter Umrah Packages 2026 from Pakistan",
+        "@id": "https://umrahagency.pk/easter-umrah-packages.html#easterumrah2027",
+        "name": "Easter Umrah Packages 2027 from Pakistan",
         "url": "https://umrahagency.pk/easter-umrah-packages.html",
-        "description": "Explore the specially designed Easter Umrah Packages 2026 from Pakistan with Umrah Agency Pakistan, offering a range of all-inclusive options including flights, Umrah visa, comfortable hotel stays near Makkah and Madinah, and ground transfers during the Easter holiday season.",
+        "description": "Explore the specially designed Easter Umrah Packages 2027 from Pakistan with Umrah Agency Pakistan, offering a range of all-inclusive options including flights, Umrah visa, comfortable hotel stays near Makkah and Madinah, and ground transfers during the Easter holiday season.",
         "provider": {
             "@type": "TravelAgency",
             "@id": "https://umrahagency.pk/#travelagency",
             "name": "Umrah Agency Pakistan",
             "url": "https://umrahagency.pk/"
         },
-        "serviceType": "Easter Umrah Packages 2026",
+        "serviceType": "Easter Umrah Packages 2027",
         "areaServed": {
             "@type": "Country",
             "name": "Pakistan"
         },
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
-            "name": "Easter Umrah Packages 2026",
+            "name": "Easter Umrah Packages 2027",
             "@id": "https://umrahagency.pk/easter-umrah-packages.html#catalog",
             "itemListElement": [{
                     "@type": "AggregateOffer",
-                    "name": "3-Star 7 Nights Easter Umrah 2026",
+                    "name": "3-Star 7 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#3star7",
                     "description": "3-star Easter Umrah package for 7 nights including return flights, visa, 4 nights in Makkah and 3 nights in Madinah with hotel and transport.",
                     "priceCurrency": "PKR",
@@ -49,12 +49,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 7 Nights Easter Umrah Package 2026"
+                        "name": "3-Star 7 Nights Easter Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "3-Star 10 Nights Easter Umrah 2026",
+                    "name": "3-Star 10 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#3star10",
                     "description": "3-star Easter Umrah package for 10 nights including return flights, visa, 5 nights in Makkah and 5 nights in Madinah with hotel and transport.",
                     "priceCurrency": "PKR",
@@ -64,12 +64,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "3-Star 10 Nights Easter Umrah Package 2026"
+                        "name": "3-Star 10 Nights Easter Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "4-Star 7 Nights Easter Umrah 2026",
+                    "name": "4-Star 7 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#4star7",
                     "description": "4-star Easter Umrah package for 7 nights with flights, visa, hotel accommodation in Makkah and Madinah and transport included.",
                     "priceCurrency": "PKR",
@@ -79,12 +79,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 7 Nights Easter Umrah Package 2026"
+                        "name": "4-Star 7 Nights Easter Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "4-Star 10 Nights Easter Umrah 2026",
+                    "name": "4-Star 10 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#4star10",
                     "description": "4-star Easter Umrah package for 10 nights including return flights, visa, hotel stays near Haram, and transfers.",
                     "priceCurrency": "PKR",
@@ -94,12 +94,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 10 Nights Easter Umrah Package 2026"
+                        "name": "4-Star 10 Nights Easter Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "5-Star 7 Nights Easter Umrah 2026",
+                    "name": "5-Star 7 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#5star7",
                     "description": "5-star Easter Umrah package for 7 nights with flights, premium hotels, visa, VIP transport, and full assistance.",
                     "priceCurrency": "PKR",
@@ -109,12 +109,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "5-Star 7 Nights Easter Umrah Package 2026"
+                        "name": "5-Star 7 Nights Easter Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "5-Star 10 Nights Easter Umrah 2026",
+                    "name": "5-Star 10 Nights Easter Umrah 2027",
                     "url": "https://umrahagency.pk/easter-umrah-packages.html#5star10",
                     "description": "5-star Easter Umrah package for 10 nights including return flights, premium hotels, visa support, and ground transfers.",
                     "priceCurrency": "PKR",
@@ -124,7 +124,7 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "5-Star 10 Nights Easter Umrah Package 2026"
+                        "name": "5-Star 10 Nights Easter Umrah Package 2027"
                     }
                 }
             ]
@@ -788,7 +788,7 @@
 
         <h2>Easter Umrah Packages – Meaningful Spiritual Travel in a Special Season</h2>
 
-        <p>Many Muslims plan their Umrah journey around significant calendar periods when they have more time off or when the travel experience feels more meaningful. While Easter is a Christian festival celebrated on Sunday, March 31, 2026, for Muslim travelers from Pakistan it often coincides with school holidays and year-end breaks, making it a convenient period to consider spiritual travel such as Umrah.</p>
+        <p>Many Muslims plan their Umrah journey around significant calendar periods when they have more time off or when the travel experience feels more meaningful. While Easter is a Christian festival celebrated on Sunday, March 28, 2027, for Muslim travelers from Pakistan it often coincides with school holidays and year-end breaks, making it a convenient period to consider spiritual travel such as Umrah.</p>
 
         <p>This guide explains everything you need to know about Easter <a href="{{ route('umrahPackages') }}">Umrah packages</a> how to plan your journey, and why this season can be a good opportunity for your pilgrimage. Whether you’re interested in affordable Easter Umrah packages, exploring cheap Easter Umrah packages, or finding the best Easter Umrah packages, this page will help you make an informed choice.</p>
 
@@ -818,7 +818,7 @@
 
         <h3>Timing and Travel Considerations Around Easter</h3>
 
-        <p>Since Easter changes dates each year, the period around it can fall at different times in the Islamic calendar. In 2026, Easter falls on March 31, which often corresponds with a transitional period between winter and spring in Saudi Arabia. This can offer moderate weather, making travel and physical activities more comfortable compared to the summer months.</p>
+        <p>Since Easter changes dates each year, the period around it can fall at different times in the Islamic calendar. In 2027, Easter falls on March 28, which often corresponds with a transitional period between winter and spring in Saudi Arabia. This can offer moderate weather, making travel and physical activities more comfortable compared to the summer months.</p>
 
         <p>When planning your Umrah around Easter, keep in mind that weather conditions, flight availability, and hotel bookings are all factors that influence the overall experience. Early planning helps ensure better availability and smoother travel.</p>
 
@@ -846,7 +846,12 @@
 
         <p>Umrah is a journey of the heart as much as it is a physical travel experience. When planned with intention and care, it can leave a lasting impact on your faith and perspective.</p>
 
-        <h3>Final Thoughts</h3>
+        
+        <h3>Easter 2027 Dates and Umrah Planning</h3>
+
+        <p>Easter 2027 falls on Sunday, 28 March 2027. This is after Ramadan 2027 and Eid ul Fitr, so the Easter holidays fall in the month of Shawwal, when the Haramain are calmer than in Ramadan and hotel rates are usually lower. This makes Easter Umrah packages 2027 a good choice for overseas Pakistanis in the UK and Europe and for families with spring school holidays. You can also explore our <a href="{{ route('ramadanUmrah') }}">Ramadan Umrah packages</a> and <a href="{{ route('umrahPackages') }}">all Umrah packages</a>.</p>
+
+<h3>Final Thoughts</h3>
 
         <p>Planning Umrah around Easter offers a practical and spiritually fulfilling opportunity for many pilgrims from Pakistan. Whether you are looking for affordable Easter Umrah packages, considering cheap Easter Umrah packages, or aiming for the best Easter Umrah packages, careful planning and early booking are key.</p>
 

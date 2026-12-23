@@ -86,7 +86,7 @@
                 <div class="row align-items-center">
                     <div class="col-md-12">
                         <p>
-                        <p>All rights reserved Umrah Agency Pakistan&nbsp;&copy; 2020- 2026</p>
+                        <p>All rights reserved Umrah Agency Pakistan&nbsp;&copy; 2020-{{ date('Y') }}</p>
 
                         <p>All the flight-inclusive holidays on this website are financially protected by the ATOL
                             scheme. When you pay you will be supplied with an ATOL Certificate. Please ask for it and

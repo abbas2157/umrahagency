@@ -1,6 +1,6 @@
 @extends('layouts.master')
 @section('meta')
-<title>Hajj Packages Pakistan 2026</title>
+<title>Hajj Packages 2027 from Pakistan | Private & Non-Shifting Hajj Packages</title>
 <meta name="description" content="Affordable Hajj packages from Pakistan with complete arrangements—flights, visa, hotels & transport. Book early for best availability and prices.">
 <link rel="canonical" href="https://umrahagency.pk/hajj-packages.html" />
 @endsection
@@ -13,31 +13,31 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://umrahagency.pk/hajj-packages.html#hajj2026",
-  "name": "Hajj Packages 2026 from Pakistan",
+  "@id": "https://umrahagency.pk/hajj-packages.html#hajj2027",
+  "name": "Hajj Packages 2027 from Pakistan",
   "url": "https://umrahagency.pk/hajj-packages.html",
-  "description": "Explore comprehensive Hajj Packages 2026 from Pakistan with Umrah Agency Pakistan. Choose from economy, standard and deluxe options including flights, Saudi Hajj visa assistance, hotel accommodation near Makkah and Madinah, transportation, guided support and full on-ground services for the sacred Hajj pilgrimage.",
+  "description": "Explore comprehensive Hajj Packages 2027 from Pakistan with Umrah Agency Pakistan. Choose from economy, standard and deluxe options including flights, Saudi Hajj visa assistance, hotel accommodation near Makkah and Madinah, transportation, guided support and full on-ground services for the sacred Hajj pilgrimage.",
   "provider": {
     "@type": "TravelAgency",
     "@id": "https://umrahagency.pk/#travelagency",
     "name": "Umrah Agency Pakistan",
     "url": "https://umrahagency.pk/"
   },
-  "serviceType": "Hajj Packages 2026",
+  "serviceType": "Hajj Packages 2027",
   "areaServed": {
     "@type": "Country",
     "name": "Pakistan"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Hajj Packages 2026",
+    "name": "Hajj Packages 2027",
     "@id": "https://umrahagency.pk/hajj-packages.html#catalog",
     "itemListElement": [
       {
         "@type": "AggregateOffer",
-        "name": "Economy Hajj Package 2026",
+        "name": "Economy Hajj Package 2027",
         "url": "https://umrahagency.pk/hajj-packages.html#economy",
-        "description": "Economy Hajj package 2026 from Pakistan including flights, visa, accommodation in standard hotels in Makkah and Madinah, tent services in Mina and Arafat, and transfers.",
+        "description": "Economy Hajj package 2027 from Pakistan including flights, visa, accommodation in standard hotels in Makkah and Madinah, tent services in Mina and Arafat, and transfers.",
         "priceCurrency": "PKR",
         "lowPrice": 1500000,
         "highPrice": 1650000,
@@ -45,13 +45,13 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "Economy Hajj Package 2026"
+          "name": "Economy Hajj Package 2027"
         }
       },
       {
         "@type": "AggregateOffer",
-        "name": "Standard Hajj Package 2026",
-        "description": "Standard Hajj package 2026 from Pakistan with mid-range hotel accommodation, flights, Hajj visa support and guided transfers throughout the pilgrimage.",
+        "name": "Standard Hajj Package 2027",
+        "description": "Standard Hajj package 2027 from Pakistan with mid-range hotel accommodation, flights, Hajj visa support and guided transfers throughout the pilgrimage.",
         "priceCurrency": "PKR",
         "lowPrice": 1700000,
         "highPrice": 1950000,
@@ -59,13 +59,13 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "Standard Hajj Package 2026"
+          "name": "Standard Hajj Package 2027"
         }
       },
       {
         "@type": "AggregateOffer",
-        "name": "Deluxe/Super Deluxe Hajj Package 2026",
-        "description": "Deluxe and Super Deluxe Hajj packages 2026 from Pakistan featuring premium hotel stays near the Haram, flights, Saudi Hajj visa, private transport, full service support and optional VIP amenities.",
+        "name": "Deluxe/Super Deluxe Hajj Package 2027",
+        "description": "Deluxe and Super Deluxe Hajj packages 2027 from Pakistan featuring premium hotel stays near the Haram, flights, Saudi Hajj visa, private transport, full service support and optional VIP amenities.",
         "priceCurrency": "PKR",
         "lowPrice": 2100000,
         "highPrice": 2500000,
@@ -73,7 +73,7 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "Deluxe Hajj Package 2026"
+          "name": "Deluxe Hajj Package 2027"
         }
       }
     ]
@@ -86,7 +86,7 @@
     <div class="banner">
         <img src="{{asset('assets/media/pages/home-page-banner-for-haditours-1.webp')}}" class="img-fluid" alt="Hajj Packages Banner - Umrah Agency Pakistan" width="1920" height="600" fetchpriority="high">
         <div class="banner-text">
-            <h1>Trusted Hajj and Umrah Travel Agency</h1>
+            <h1>Hajj Packages 2027 from Pakistan</h1>
         </div>
     </div>
     <div class="searchEngine" id="packageInquiry">
@@ -480,18 +480,18 @@
             required for all Muslims who can go both financially and physically. Completing Hajj fulfils this vital
             duty and shows a Muslim&#39;s commitment to their faith.</p>
 
-        <h2 style="text-align: justify;">Hajj Packages 2026</h2>
+        <h2 style="text-align: justify;">Hajj Packages 2027</h2>
 
         <p style="text-align: justify;">&quot;Hajj&quot; is a sacred term for all Muslims, and the desire to visit
             not only the House of God but also the places where His beloved Prophet (PBUH) lived and
             spent time is the craving of all belonging to the religion Islam. It was one of the five pillars of
-            Islam which are declared mandatory for those Muslims who are financially stable to pay the visit. Umrah Agency Pakistan offers cheap Hajj packages in 2026, which are not only economical but also reasonable in terms
+            Islam which are declared mandatory for those Muslims who are financially stable to pay the visit. Umrah Agency Pakistan offers cheap Hajj packages in 2027, which are not only economical but also reasonable in terms
             of providing the best Hajj packages. These best hajj packages include providing visa services, flight,
             Qurbani, Hotel stay, transport, and Hajj draft. Affordable hajj packages are every Muslim’s
             desire. Those looking for affordable Hajj packages will be very pleased to know that Umrah Agency Pakistan is
-            offering the following exciting and cheap Hajj packages for 2026:</p>
+            offering the following exciting and cheap Hajj packages for 2027:</p>
 
-        <h2 style="text-align: justify;">Amazing and affordable Hajj Packages 2026 for Muslim Community</h2>
+        <h2 style="text-align: justify;">Amazing and affordable Hajj Packages 2027 for Muslim Community</h2>
 
         <p style="text-align: justify;"><strong>3 weeks 5 star best Hajj package</strong></p>
 
@@ -517,7 +517,7 @@
         <p style="text-align: justify;"><strong>4 Weeks non-shifting best Hajj packages</strong></p>
 
         <p style="text-align: justify;">We value our customers’ comfort and holy needs, presenting another
-            package among the cheap Hajj packages 2026, which is not only the best Hajj package in terms of the way
+            package among the cheap Hajj packages 2027, which is not only the best Hajj package in terms of the way
             it facilitates but is also affordable to the majority of our valued citizens of Pakistan. This is a
             complete month, a non-shifting package which is providing the opportunity to the residents of Pakistan to
             pay a visit to the Holy cities of Makkah and Madinah and have visits of sacred places like
@@ -598,7 +598,62 @@
                 Kaaba.</li>
         </ul>
 
-        <h3>FAQs</h3>
+        
+        <h2>Hajj Packages 2027 from Pakistan – Government and Private Scheme</h2>
+
+        <p>Pakistani pilgrims can perform Hajj 2027 through two routes: the Government Hajj Scheme run by the Ministry of Religious Affairs, and the Private Hajj Scheme offered by licensed Hajj tour operators. Hajj 2027 is expected around the middle of May 2027, subject to moon sighting. Understanding the difference between both schemes helps you choose the right Hajj package for your family.</p>
+
+        <h3>Government Hajj Scheme 2027 – Price and Duration</h3>
+
+        <p>For Hajj 2027 the government announced two packages: a regular package of around Rs 1.2 million with a stay of about 40 to 42 days, and a short package of around Rs 1.3 million with a stay of about 20 to 22 days. Registration and payments for the government scheme are made through the official Pak Hajj app in instalments. Final prices and schedules are announced by the Ministry of Religious Affairs, so always confirm the latest details from official sources.</p>
+
+        <h3>Private Hajj Packages 2027 from Pakistan</h3>
+
+        <p>Private Hajj packages give you more choice in hotels, duration and services. They are offered in different categories so you can select a package according to your budget:</p>
+
+        <ul>
+            <li><strong>Economy Hajj Package 2027:</strong> 3 star category hotels at a reasonable distance from the Haram, with shared accommodation and group transport.</li>
+            <li><strong>Standard Hajj Package 2027:</strong> 4 star hotels closer to the Haram, better tents in Mina and guided group support.</li>
+            <li><strong>VIP / 5 Star Hajj Package 2027:</strong> 5 star hotels near Masjid al-Haram, upgraded Mina and Arafat camps and personal care for elderly pilgrims.</li>
+        </ul>
+
+        <h3>Shifting and Non-Shifting Hajj Packages</h3>
+
+        <p>In a <strong>non-shifting Hajj package</strong> you stay in the same hotel near the Haram before and after the days of Hajj, which is easier for elderly pilgrims. In a <strong>shifting package</strong> you move to a building in Aziziyah during the Hajj days, which lowers the overall cost. Explore our packages: <a href="{{ route('hajjDetail', ['slug' => '2-3-weeks-hajj-package-non-shifting']) }}">2–3 Weeks Non-Shifting Hajj Package</a>, <a href="{{ route('hajjDetail', ['slug' => '4-weeks-hajj-package-non-shifting']) }}">4 Weeks Non-Shifting Hajj Package</a> and <a href="{{ route('hajjDetail', ['slug' => '5-star-hajj-package-non-shifting']) }}">5 Star Non-Shifting Hajj Package</a>.</p>
+
+        <h3>Hajj Packages from Lahore and Other Cities of Pakistan</h3>
+
+        <p>We arrange Hajj packages from Lahore, Karachi, Islamabad, Peshawar, Multan and other cities. Pilgrims from Lahore are welcome to visit our office in Johar Town to discuss private Hajj packages, Hajj packages for couples and family groups.</p>
+
+        <h3>Documents Required for Hajj 2027</h3>
+
+        <ul>
+            <li>Pakistani passport valid for at least six months after the Hajj dates</li>
+            <li>Valid CNIC (or NICOP for overseas Pakistanis)</li>
+            <li>Recent passport-size photographs with white background</li>
+            <li>Meningitis and other vaccinations required by Saudi authorities</li>
+            <li>Mahram details for women where applicable</li>
+        </ul>
+
+        <h3>Hajj 2027 – Quick Answers</h3>
+
+        <p><strong>What is the Hajj package price in Pakistan for 2027?</strong><br>
+        For the government scheme, the announced Hajj 2027 cost is around Rs 1.2 million for the regular package and around Rs 1.3 million for the short package. Private Hajj package prices depend on hotel category, duration and Mina/Arafat services. Contact us for the latest private Hajj package prices.</p>
+
+        <p><strong>What is the difference between government and private Hajj packages?</strong><br>
+        The government scheme is managed by the Ministry of Religious Affairs and is selected through its own process. Private Hajj packages are offered by licensed tour operators and give you more choice of hotels, duration and services.</p>
+
+        <p><strong>Which Hajj package is best for elderly parents?</strong><br>
+        A non-shifting 5 star or 4 star package is usually best for elderly pilgrims, because the hotel stays close to the Haram and there is no shifting during the Hajj days.</p>
+
+        <p><strong>How long is a short Hajj package?</strong><br>
+        A short Hajj package is usually around 2 to 3 weeks, while a regular package is around 4 to 6 weeks.</p>
+
+        <p><strong>When is Hajj 2027 expected?</strong><br>
+        Hajj 2027 is expected around the middle of May 2027. The exact dates depend on the sighting of the Dhul Hijjah moon.</p>
+
+
+<h3>FAQs</h3>
 
         <h4>What are the dates of Hajj?</h4>
 

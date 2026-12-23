@@ -1,10 +1,10 @@
 @extends('layouts.master')
 @section('meta')
-<title>Umrah Packages 2026 from Pakistan | All-Inclusive Deals</title>
-<meta name="description" content="Umrah packages 2026 from Pakistan, with flights, hotels, visa, and transport included. Affordable deals for families, groups, and individuals.">
+<title>Umrah Packages 2027 from Pakistan | All-Inclusive Deals</title>
+<meta name="description" content="Umrah packages 2027 from Pakistan, with flights, hotels, visa, and transport included. Affordable deals for families, groups, and individuals.">
 <link rel="canonical" href="https://umrahagency.pk/umrah-packages-2026.html" />
-@section('og_title', 'Umrah Packages 2026 from Pakistan | All-Inclusive Deals')
-@section('og_description', 'Umrah packages 2026 from Pakistan, with flights, hotels, visa, and transport included. Affordable deals for families, groups, and individuals.')
+@section('og_title', 'Umrah Packages 2027 from Pakistan | All-Inclusive Deals')
+@section('og_description', 'Umrah packages 2027 from Pakistan, with flights, hotels, visa, and transport included. Affordable deals for families, groups, and individuals.')
 @section('og_url', 'https://umrahagency.pk/umrah-packages-2026.html')
 @endsection
 
@@ -15,31 +15,31 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://umrahagency.pk/umrah-packages-2026.html#umrah2026",
-  "name": "Umrah Packages 2026 from Pakistan",
+  "@id": "https://umrahagency.pk/umrah-packages-2026.html#umrah2027",
+  "name": "Umrah Packages 2027 from Pakistan",
   "url": "https://umrahagency.pk/umrah-packages-2026.html",
-  "description": "Discover comprehensive Umrah Packages 2026 with Umrah Agency Pakistan, offering affordable and luxury pilgrimage options from Pakistan. Choose from 3 star, 4 star, and 5 star Umrah packages including return flights, Umrah visa processing, hotel accommodation in Makkah and Madinah, ground transport, and guided assistance. Flexible durations from 7 to 14 nights are available throughout 2026. Whether you are looking for budget Umrah deals or premium all-inclusive packages, our 2026 Umrah packages ensure a smooth, comfortable, and spiritually enriching journey. Book your Umrah 2026 package today with trusted Pakistan travel experts.",
+  "description": "Discover comprehensive Umrah Packages 2027 with Umrah Agency Pakistan, offering affordable and luxury pilgrimage options from Pakistan. Choose from 3 star, 4 star, and 5 star Umrah packages including return flights, Umrah visa processing, hotel accommodation in Makkah and Madinah, ground transport, and guided assistance. Flexible durations from 7 to 14 nights are available throughout 2027. Whether you are looking for budget Umrah deals or premium all-inclusive packages, our 2027 Umrah packages ensure a smooth, comfortable, and spiritually enriching journey. Book your Umrah 2027 package today with trusted Pakistan travel experts.",
   "provider": {
     "@type": "TravelAgency",
     "@id": "https://umrahagency.pk/#travelagency",
     "name": "Umrah Agency Pakistan",
     "url": "https://umrahagency.pk/"
   },
-  "serviceType": "Umrah Packages 2026",
+  "serviceType": "Umrah Packages 2027",
   "areaServed": {
     "@type": "Country",
     "name": "Pakistan"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Umrah Packages 2026",
+    "name": "Umrah Packages 2027",
     "@id": "https://umrahagency.pk/umrah-packages-2026.html#catalog",
     "itemListElement": [
       {
         "@type": "AggregateOffer",
-        "name": "3-Star Umrah Packages 2026",
+        "name": "3-Star Umrah Packages 2027",
         "url": "https://umrahagency.pk/umrah-packages-2026.html#3star",
-        "description": "Affordable 3-star Umrah packages 2026 including flights, visa, hotel accommodation, and ground transport.",
+        "description": "Affordable 3-star Umrah packages 2027 including flights, visa, hotel accommodation, and ground transport.",
         "priceCurrency": "PKR",
         "lowPrice": 185000,
         "highPrice": 250000,
@@ -47,14 +47,14 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "3-Star Umrah Package 2026"
+          "name": "3-Star Umrah Package 2027"
         }
       },
       {
         "@type": "AggregateOffer",
-        "name": "4-Star Umrah Packages 2026",
+        "name": "4-Star Umrah Packages 2027",
         "url": "https://umrahagency.pk/umrah-packages-2026.html#4star",
-        "description": "Comfortable 4-star Umrah packages 2026 with hotels close to Haram, return flights, visa processing, and transport services.",
+        "description": "Comfortable 4-star Umrah packages 2027 with hotels close to Haram, return flights, visa processing, and transport services.",
         "priceCurrency": "PKR",
         "lowPrice": 235000,
         "highPrice": 300000,
@@ -62,14 +62,14 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "4-Star Umrah Package 2026"
+          "name": "4-Star Umrah Package 2027"
         }
       },
       {
         "@type": "AggregateOffer",
-        "name": "5-Star Umrah Packages 2026",
+        "name": "5-Star Umrah Packages 2027",
         "url": "https://umrahagency.pk/umrah-packages-2026.html#5star",
-        "description": "Luxury 5-star Umrah packages 2026 featuring premium hotels in Makkah and Madinah, visa assistance, VIP transport, and optional business-class flights.",
+        "description": "Luxury 5-star Umrah packages 2027 featuring premium hotels in Makkah and Madinah, visa assistance, VIP transport, and optional business-class flights.",
         "priceCurrency": "PKR",
         "lowPrice": 335000,
         "highPrice": 500000,
@@ -77,7 +77,7 @@
         "availability": "https://schema.org/InStock",
         "itemOffered": {
           "@type": "Service",
-          "name": "5-Star Umrah Package 2026"
+          "name": "5-Star Umrah Package 2027"
         }
       }
     ]
@@ -237,7 +237,7 @@
 
         <div class="packagesCarousel">
             <div class="sectionMainHeading">
-                <h2>Special Offers for Umrah Packages 2026</h2>
+                <h2>Special Offers for Umrah Packages 2027</h2>
                 <p>03 Star Umrah Packages</p>
             </div>
             <div class="featuredPackagesUid featured-slick-carousel">
@@ -925,99 +925,99 @@
     <div class="container scroll-page-content page-content-styling">
     
 
-        <h2>Umrah Packages 2026 from Pakistan – Early Booking Now Open</h2>
+        <h2>Umrah Packages 2027 from Pakistan – Early Booking Now Open</h2>
 
-        <p>Planning ahead allows you to secure the best hotels, preferred departure dates, and competitive fares for your sacred journey. Our Umrah Packages 2026 from Pakistan are now open for early booking, offering flexible departures, carefully selected accommodation, and complete travel support for pilgrims across the country.</p>
+        <p>Planning ahead allows you to secure the best hotels, preferred departure dates, and competitive fares for your sacred journey. Our Umrah Packages 2027 from Pakistan are now open for early booking, offering flexible departures, carefully selected accommodation, and complete travel support for pilgrims across the country.</p>
 
-        <p>Whether you are planning Ramadan Umrah 2026, travelling during school holidays, or looking for off-peak 2026 Umrah deals, securing your place early ensures better availability and smoother visa processing.</p>
-        <p>With demand increasing every year, booking your Umrah 2026 from Pakistan in advance provides peace of mind and financial flexibility.</p>
+        <p>Whether you are planning Ramadan Umrah 2027, travelling during school holidays, or looking for off-peak 2027 Umrah deals, securing your place early ensures better availability and smoother visa processing.</p>
+        <p>With demand increasing every year, booking your Umrah 2027 from Pakistan in advance provides peace of mind and financial flexibility.</p>
 
-        <h2>Why 2026 Is the Ideal Year to Plan Your Umrah Early</h2>
+        <h2>Why 2027 Is the Ideal Year to Plan Your Umrah Early</h2>
 
-        <h3>Increasing Demand for Umrah 2026 from Pakistan</h3>
+        <h3>Increasing Demand for Umrah 2027 from Pakistan</h3>
         <p>
-            Interest in Umrah Packages 2026 is already rising due to Ramadan 2026 falling in favourable travel months and increasing post-Hajj travel momentum. Pakistan families often coordinate travel around holidays, making various periods highly competitive periods.
+            Interest in Umrah Packages 2027 is already rising due to Ramadan 2027 falling in favourable travel months and increasing post-Hajj travel momentum. Pakistan families often coordinate travel around holidays, making various periods highly competitive periods.
         </p>
         <p>
             Early booking protects you from last-minute price increases and limited hotel choices.
         </p>
 
-        <h3>Limited Hotel Availability Near Haram in 2026</h3>
+        <h3>Limited Hotel Availability Near Haram in 2027</h3>
         <p>
             Hotels close to Masjid al-Haram in Makkah and Al-Masjid an-Nabawi in Madinah fill quickly, especially during Ramadan and winter holidays.
         </p>
         <p>
-            Premium properties such as Pullman ZamZam Makkah and Anwar Al Madinah Mövenpick are often reserved months ahead. Securing your 2026 Umrah package early gives you access to better room categories and walking-distance convenience.
+            Premium properties such as Pullman ZamZam Makkah and Anwar Al Madinah Mövenpick are often reserved months ahead. Securing your 2027 Umrah package early gives you access to better room categories and walking-distance convenience.
         </p>
 
-        <h3>Price Trends for Umrah Packages 2026</h3>
+        <h3>Price Trends for Umrah Packages 2027</h3>
         <p>
-            Flight costs and hotel rates typically increase as peak months approach. Ramadan Umrah 2026 packages and December departures are expected to be priced higher due to demand.
+            Flight costs and hotel rates typically increase as peak months approach. Ramadan Umrah 2027 packages and December departures are expected to be priced higher due to demand.
         </p>
         <p>
-            Off-peak months such as January and February 2026 often provide more affordable Umrah 2026 deals, especially for longer stays.
+            Off-peak months such as January and February 2027 often provide more affordable Umrah 2027 deals, especially for longer stays.
         </p>
 
-        <H2>Available Umrah 2026 Departure Months</H2>
+        <H2>Available Umrah 2027 Departure Months</H2>
 
         <p>We offer multiple departure options throughout the year to suit different schedules and budgets.
         </p>
 
-        <h3>January & February 2026 Umrah Packages</h3>
+        <h3>January & February 2027 Umrah Packages</h3>
         <p>
-            Early 2026 offers cooler weather and fewer crowds, making January and February ideal for pilgrims seeking a peaceful Umrah experience. Families, elderly travelers, and solo pilgrims can enjoy easier access to Haram and a calm environment. These months also provide competitive Umrah 2026 packages from Pakistan at attractive rates.
+            Early 2027 offers cooler weather and fewer crowds, making January and February ideal for pilgrims seeking a peaceful Umrah experience. Families, elderly travelers, and solo pilgrims can enjoy easier access to Haram and a calm environment. These months also provide competitive Umrah 2027 packages from Pakistan at attractive rates.
         </p>
 
-        <h3>Ramadan Umrah 2026 Packages</h3>
+        <h3>Ramadan Umrah 2027 Packages</h3>
         <p>
-            Ramadan is the most spiritually rewarding period for Umrah, and our Ramadan Umrah 2026 packages from Pakistan cater to all needs, from full-month stays to short 7–10 night options. Early booking is essential due to high demand, ensuring the best hotels near Haram and flexible flight options. Pilgrims can experience maximum blessings while enjoying comfortable arrangements and guided support.
+            Ramadan is the most spiritually rewarding period for Umrah, and our Ramadan Umrah 2027 packages from Pakistan cater to all needs, from full-month stays to short 7–10 night options. Early booking is essential due to high demand, ensuring the best hotels near Haram and flexible flight options. Pilgrims can experience maximum blessings while enjoying comfortable arrangements and guided support.
         </p>
 
-        <h3>Easter & Summer 2026 Umrah Packages</h3>
+        <h3>Easter & Summer 2027 Umrah Packages</h3>
         <p>
-            Various holidays in 2026 are popular for Pakistan families, providing structured travel dates and convenient options. Our seasonal Umrah 2026 packages offer a variety of hotel categories, flexible durations, and group-friendly arrangements. These months are perfect for pilgrims seeking extended stays with a combination of spiritual reflection and family-friendly travel.
+            Various holidays in 2027 are popular for Pakistan families, providing structured travel dates and convenient options. Our seasonal Umrah 2027 packages offer a variety of hotel categories, flexible durations, and group-friendly arrangements. These months are perfect for pilgrims seeking extended stays with a combination of spiritual reflection and family-friendly travel.
         </p>
 
-        <h3>Rabi al-Awwal & Post-Hajj 2026</h3>
+        <h3>Rabi al-Awwal & Post-Hajj 2027</h3>
         <p>
-            Travelling in Rabi al-Awwal 2026 or after Hajj provides moderate crowds and balanced pricing, making it an ideal choice for value-conscious pilgrims. These months combine comfortable hotel options near Haram with quieter rituals for Tawaf and Sa’i. Pilgrims can enjoy a fulfilling spiritual journey without the rush of peak seasons.
+            Travelling in Rabi al-Awwal 2027 or after Hajj provides moderate crowds and balanced pricing, making it an ideal choice for value-conscious pilgrims. These months combine comfortable hotel options near Haram with quieter rituals for Tawaf and Sa’i. Pilgrims can enjoy a fulfilling spiritual journey without the rush of peak seasons.
         </p>
 
-        <h3>December 2026 Umrah Packages</h3>
+        <h3>December 2027 Umrah Packages</h3>
         <p>
-            December departures coincide with winter holidays, offering convenient scheduling for Pakistan families while maintaining a peaceful Umrah experience. Our December 2026 Umrah packages from Pakistan include flexible hotel options, smooth flights, and guided tours. This period provides a blend of favorable weather, accessibility, and spiritual tranquility.
+            December departures coincide with winter holidays, offering convenient scheduling for Pakistan families while maintaining a peaceful Umrah experience. Our December 2027 Umrah packages from Pakistan include flexible hotel options, smooth flights, and guided tours. This period provides a blend of favorable weather, accessibility, and spiritual tranquility.
         </p>
 
-        <h2>Types of Umrah Packages 2026 Available
+        <h2>Types of Umrah Packages 2027 Available
         </h2>
-        <p>We offer structured 2026 Umrah packages Pakistan tailored to different preferences.</p>
+        <p>We offer structured 2027 Umrah packages Pakistan tailored to different preferences.</p>
 
 
-        <h4>Economy Umrah 2026 Packages</h4>
+        <h4>Economy Umrah 2027 Packages</h4>
         <p>
             Designed for budget-conscious pilgrims, these packages provide reliable accommodation, return flights, and visa support at competitive rates.
         </p>
 
-        <h4>4 Star Umrah 2026 Packages</h4>
+        <h4>4 Star Umrah 2027 Packages</h4>
         <p>
             Ideal for pilgrims seeking comfort and proximity to Haram, 4★ options balance quality accommodation with value pricing.
         </p>
 
-        <h4>5 Star Umrah 2026 Luxury Packages</h4>
+        <h4>5 Star Umrah 2027 Luxury Packages</h4>
         <p>
-            For those prioritising convenience and premium facilities, our luxury 5 Star Umrah 2026 packages include top-rated hotels within walking distance of the holy mosques.
+            For those prioritising convenience and premium facilities, our luxury 5 Star Umrah 2027 packages include top-rated hotels within walking distance of the holy mosques.
         </p>
 
-        <h4>Family Umrah Packages 2026</h4>
+        <h4>Family Umrah Packages 2027</h4>
         <p>
-            Travelling with children or elderly relatives requires additional care. Our Family Umrah 2026 packages include flexible room options and convenient flight schedules.
+            Travelling with children or elderly relatives requires additional care. Our Family Umrah 2027 packages include flexible room options and convenient flight schedules.
         </p>
 
 
 
-        <h4>What is the price of the Umrah package 2026 with Umrah Agency Pakistan now?</h4>
+        <h4>What is the price of the Umrah package 2027 with Umrah Agency Pakistan now?</h4>
 
-        <p>At Umrah Agency Pakistan, we ensure you get the best prices for your Umrah package for 2026 right now. Our
+        <p>At Umrah Agency Pakistan, we ensure you get the best prices for your Umrah package for 2027 right now. Our
             packages start from as low as PKR 220,000.</p>
 
         <h4>Which airlines can I get direct flights with for my Umrah package?</h4>

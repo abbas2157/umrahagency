@@ -1,9 +1,9 @@
 @extends('layouts.master')
 @section('meta')
-<title>Lahore Umrah Packages 2026 | Cheap All-Inclusive Deals</title>
+<title>Umrah Packages from Lahore 2027 | Cheap All-Inclusive Deals</title>
 <meta name="description" content="Book Lahore Umrah packages at affordable prices with all-inclusive deals. Includes flights, hotels, visa & transport for a smooth and spiritual journey.">
 <link rel="canonical" href="https://umrahagency.pk/lahore-umrah-packages.html" />
-@section('og_title', 'Lahore Umrah Packages 2026 | Cheap All-Inclusive Deals')
+@section('og_title', 'Lahore Umrah Packages 2027 | Cheap All-Inclusive Deals')
 @section('og_description', 'Book Lahore Umrah packages at affordable prices with all-inclusive deals. Includes flights, hotels, visa & transport for a smooth and spiritual journey.')
 @section('og_url', 'https://umrahagency.pk/lahore-umrah-packages.html')
 @endsection
@@ -16,28 +16,28 @@
     {
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://umrahagency.pk/lahore-umrah-packages.html#lahoreumrah2026",
-        "name": "Lahore Umrah Packages 2026 from Pakistan",
+        "@id": "https://umrahagency.pk/lahore-umrah-packages.html#lahoreumrah2027",
+        "name": "Lahore Umrah Packages 2027 from Pakistan",
         "url": "https://umrahagency.pk/lahore-umrah-packages.html",
-        "description": "Discover Lahore Umrah Packages 2026 from Pakistan with Umrah Agency Pakistan, offering flight-inclusive 4-star and 5-star options including Umrah visas, hotel stays in Makkah & Madinah, transfers, and flexible durations from 7 to 14 nights. Depart conveniently from Lahore Airport with expert support and spiritually fulfilling arrangements.",
+        "description": "Discover Lahore Umrah Packages 2027 from Pakistan with Umrah Agency Pakistan, offering flight-inclusive 4-star and 5-star options including Umrah visas, hotel stays in Makkah & Madinah, transfers, and flexible durations from 7 to 14 nights. Depart conveniently from Lahore Airport with expert support and spiritually fulfilling arrangements.",
         "provider": {
             "@type": "TravelAgency",
             "@id": "https://umrahagency.pk/#travelagency",
             "name": "Umrah Agency Pakistan",
             "url": "https://umrahagency.pk/"
         },
-        "serviceType": "Lahore Umrah Packages 2026",
+        "serviceType": "Lahore Umrah Packages 2027",
         "areaServed": {
             "@type": "Country",
             "name": "Pakistan"
         },
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
-            "name": "Lahore Umrah Packages 2026",
+            "name": "Lahore Umrah Packages 2027",
             "@id": "https://umrahagency.pk/lahore-umrah-packages.html#catalog",
             "itemListElement": [{
                     "@type": "AggregateOffer",
-                    "name": "4-Star 7 Nights Lahore Umrah Package 2026",
+                    "name": "4-Star 7 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#4star7",
                     "description": "4-star Umrah package from Lahore including return flights, Umrah visa, Makkah 3 nights, Madinah 4 nights, hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -47,12 +47,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 7 Nights Lahore Umrah Package 2026"
+                        "name": "4-Star 7 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "4-Star 10 Nights Lahore Umrah Package 2026",
+                    "name": "4-Star 10 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#4star10",
                     "description": "4-star Umrah package from Lahore including return flights, Umrah visa, Makkah 5 nights, Madinah 5 nights, hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -62,12 +62,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 10 Nights Lahore Umrah Package 2026"
+                        "name": "4-Star 10 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "4-Star 12 Nights Lahore Umrah Package 2026",
+                    "name": "4-Star 12 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#4star12",
                     "description": "4-star Umrah package from Lahore including return flights, Umrah visa, Makkah 6 nights, Madinah 6 nights, hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -77,12 +77,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 12 Nights Lahore Umrah Package 2026"
+                        "name": "4-Star 12 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "4-Star 14 Nights Lahore Umrah Package 2026",
+                    "name": "4-Star 14 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#4star14",
                     "description": "4-star Umrah package from Lahore including return flights, Umrah visa, Makkah 7 nights, Madinah 7 nights, hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -92,12 +92,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "4-Star 14 Nights Lahore Umrah Package 2026"
+                        "name": "4-Star 14 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "5-Star 7 Nights Lahore Umrah Package 2026",
+                    "name": "5-Star 7 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#5star7",
                     "description": "5-star Umrah package from Lahore including return flights, Umrah visa, Makkah 3 nights, Madinah 4 nights, premium hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -107,12 +107,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "5-Star 7 Nights Lahore Umrah Package 2026"
+                        "name": "5-Star 7 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "5-Star 12 Nights Lahore Umrah Package 2026",
+                    "name": "5-Star 12 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#5star12",
                     "description": "5-star Umrah package from Lahore including return flights, Umrah visa, Makkah 6 nights, Madinah 6 nights, premium hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -122,12 +122,12 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "5-Star 12 Nights Lahore Umrah Package 2026"
+                        "name": "5-Star 12 Nights Lahore Umrah Package 2027"
                     }
                 },
                 {
                     "@type": "AggregateOffer",
-                    "name": "5-Star 14 Nights Lahore Umrah Package 2026",
+                    "name": "5-Star 14 Nights Lahore Umrah Package 2027",
                     "url": "https://umrahagency.pk/lahore-umrah-packages.html#5star14",
                     "description": "5-star Umrah package from Lahore including return flights, Umrah visa, Makkah 7 nights, Madinah 7 nights, premium hotel, and transfers.",
                     "priceCurrency": "PKR",
@@ -137,7 +137,7 @@
                     "availability": "https://schema.org/InStock",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "5-Star 14 Nights Lahore Umrah Package 2026"
+                        "name": "5-Star 14 Nights Lahore Umrah Package 2027"
                     }
                 }
             ]
@@ -150,7 +150,7 @@
     <div class="banner">
         <img src="{{asset('assets/media/pages/home-page-banner-for-haditours-1.webp')}}" class="img-fluid" alt="Banner Image - Umrah Agency Pakistan">
         <div class="banner-text">
-            <h1>Lahore Umrah Packages</h1>
+            <h1>Umrah Packages from Lahore 2027</h1>
         </div>
     </div>
     <div class="searchEngine" id="packageInquiry">
@@ -691,7 +691,7 @@
 
         <h2>Prepare for Lahore Umrah</h2>
 
-        <p>Before you start your Lahore Umrah 2026, remember that getting ready is super important. When
+        <p>Before you start your Lahore Umrah 2027, remember that getting ready is super important. When
             you’re well-prepared, you can enjoy your spiritual journey more.</p>
 
         <ul>
@@ -713,12 +713,54 @@
                 offering different services. So, pick one that matches your budget and preferences.</li>
         </ul>
 
-        <h2>On a Final Note</h2>
+        
+        <h2>Umrah Packages from Lahore 2027 – 7, 10, 14 and 21 Days</h2>
+
+        <p>Our Umrah packages from Lahore are available for different durations so you can plan according to your leave and budget. All packages are all-inclusive with Umrah visa, return air ticket from Allama Iqbal International Airport Lahore, hotels in Makkah and Madinah, and transport.</p>
+
+        <ul>
+            <li><strong>7 Days Umrah Package from Lahore:</strong> a short Umrah trip for working people. See the <a href="{{ route('umrahDetail', ['slug' => '3-star-7-nights-umrah-package']) }}">3 Star 7 Nights package</a> and <a href="{{ route('umrahDetail', ['slug' => '7-nights-5-star-umrah-package']) }}">5 Star 7 Nights package</a>.</li>
+            <li><strong>10 Days Umrah Package from Lahore:</strong> the most popular choice, with enough time for Ziyarat in both cities. See the <a href="{{ route('umrahDetail', ['slug' => '3-star-10-nights-umrah-package']) }}">3 Star 10 Nights</a> and <a href="{{ route('umrahDetail', ['slug' => '10-nights-5-star-umrah-package']) }}">5 Star 10 Nights</a> packages.</li>
+            <li><strong>14 Days Umrah Package from Lahore:</strong> ideal for families and elderly parents who want a relaxed schedule. See the <a href="{{ route('umrahDetail', ['slug' => '3-star-14-nights-umrah-package']) }}">3 Star 14 Nights</a> and <a href="{{ route('umrahDetail', ['slug' => '5-star-14-nights-family-umrah-package1']) }}">5 Star 14 Nights Family</a> packages.</li>
+            <li><strong>21 Days and Custom Umrah Packages:</strong> longer stays and custom nights in Makkah and Madinah are available on request.</li>
+        </ul>
+
+        <h3>3 Star, 4 Star, 5 Star and VIP Umrah Packages from Lahore</h3>
+
+        <p>Choose an economy 3 star Umrah package from Lahore if you want the cheapest option, a 4 star package for a balance of comfort and price, or a 5 star and VIP Umrah package from Lahore for hotels at walking distance from Masjid al-Haram and Masjid an-Nabawi. All categories include the same complete visa and transport support.</p>
+
+        <h3>Flights from Lahore to Jeddah and Madinah</h3>
+
+        <p>Lahore has regular flights to both Jeddah and Madinah with Pakistani and Saudi airlines. Depending on availability, we book direct flights so that pilgrims from Lahore, Gujranwala, Sheikhupura, Kasur, Sialkot and Faisalabad can start their journey from the nearest airport without extra transit.</p>
+
+        <h3>Umrah Agency in Lahore – Visit Our Office</h3>
+
+        <p>Umrah Agency Pakistan is based in Johar Town, Lahore, near Doctors Hospital. You can visit our office to discuss packages, submit documents for your <a href="{{ route('umrahVisa') }}">Umrah visa from Pakistan</a> and pay in person. Our team also helps with group bookings, family Umrah packages and <a href="{{ route('ramadanUmrah') }}">Ramadan Umrah packages from Lahore</a>.</p>
+
+        <h3>Umrah Packages from Lahore 2027 – Quick Answers</h3>
+
+        <p><strong>What is the price of a 10 days Umrah package from Lahore?</strong><br>
+        The price depends on hotel category, airline and travel month. Off-season months are cheaper, while Ramadan and December holidays cost more. Contact us with your dates for the latest price.</p>
+
+        <p><strong>Which is the cheapest Umrah package from Lahore?</strong><br>
+        The 3 star 7 nights economy package is usually the cheapest option. Booking early and travelling outside peak season also reduces the cost.</p>
+
+        <p><strong>Are your Umrah packages from Lahore all inclusive?</strong><br>
+        Yes. Our packages include Umrah visa, return flights from Lahore, hotels in Makkah and Madinah, and airport and intercity transport.</p>
+
+        <p><strong>Do you have an office in Lahore?</strong><br>
+        Yes, our office is in Johar Town, Lahore, near Doctors Hospital.</p>
+
+        <p><strong>Can I book a 14 days Umrah package from Lahore for my family?</strong><br>
+        Yes. We arrange 14 nights family Umrah packages with 3 star, 4 star and 5 star hotels and family rooms.</p>
+
+
+<h2>On a Final Note</h2>
 
         <p>Umrah is a unique journey that can change your life and make you feel closer to God. And Lahore, with
             its diverse community, is a great starting point for this fantastic adventure.</p>
 
-        <p>Our Lahore <a href="{{ route('umrahPackages2026') }}">Umrah packages 2026</a> make going on this journey easier. They help you travel comfortably and without
+        <p>Our Lahore <a href="{{ route('umrahPackages2026') }}">Umrah packages 2027</a> make going on this journey easier. They help you travel comfortably and without
             worries so you can fully concentrate on your religious experience. So, if you want the ease of
             everything being handled for you, it’s time you visit our website. Browse through the several
             choices, and pick a Lahore Umrah package that suits your needs!</p>
