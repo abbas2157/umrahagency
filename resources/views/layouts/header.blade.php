@@ -5,8 +5,8 @@
             <div class="topbar-inner d-flex align-items-center flex-wrap" style="justify-content: center; position: relative;">
                 <!-- Left: Contact Info -->
                 <div class="topbar-left d-flex flex-wrap align-items-center" style="gap: 14px;">
-                   <a href="tel:03251212747" style="color: #fff; text-decoration: none; white-space: nowrap;">
-                        <i class="fa fa-phone" style="margin-right: 14px; vertical-align: middle;"></i><span style="vertical-align: middle;">03251212747</span>
+                   <a href="tel:03035770363" style="color: #fff; text-decoration: none; white-space: nowrap;">
+                        <i class="fa fa-phone" style="margin-right: 14px; vertical-align: middle;"></i><span style="vertical-align: middle;">03035770363</span>
                     </a>
                     <a href="mailto:info@umrahagency.pk" style="color: #fff; text-decoration: none; white-space: nowrap;">
                         <i class="fa fa-envelope" style="margin-right: 14px; vertical-align: middle;"></i><span style="vertical-align: middle;">info@umrahagency.pk</span>
@@ -60,9 +60,9 @@
                 <img class="img-responsive" src="{{asset('assets/images/logo.png')}}" alt="Umrah Agency Pakistan" width="113" height="75">
             </a>
             <div class="whts d-flex d-md-none">
-                <a href="https://wa.me/923251212747" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                <a href="https://wa.me/923035770363" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
                     <i class="fa fa-whatsapp" style="font-size: 20px; color: #25d366;"></i>
-                    <span class="d-none d-sm-block d-md-none ">03251212747</span>
+                    <span class="d-none d-sm-block d-md-none ">03035770363</span>
                 </a>
             </div>
             <div class="custom-nav navbar-offcanvas navbar-offcanvas-fade navbar-collapse" id="navbarSupportedContent">
@@ -100,7 +100,7 @@
     </nav>
     <!--mobile view button-->
     <div class="mobileButtons">
-        <a class="phone" href="tel:03251212747" aria-label="Call us"><i class="fa fa-phone" style="font-size: 22px; color: #193670;"></i></a>
+        <a class="phone" href="tel:03035770363" aria-label="Call us"><i class="fa fa-phone" style="font-size: 22px; color: #193670;"></i></a>
     </div>
     <!--mobile view button-->
 </header>

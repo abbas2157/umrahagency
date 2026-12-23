@@ -1,10 +1,10 @@
 @extends('layouts.master')
 @section('meta')
 <title>Contact Us | Umrah Agency Pakistan - Plan Your Spiritual Hajj & Umrah Journey</title>
-<meta name="description" content="Get in touch with Umrah Agency Pakistan for personalized Hajj and Umrah packages. Visit our Pakistan office, call us at 03251212747, or email info@umrahagency.pk.">
+<meta name="description" content="Get in touch with Umrah Agency Pakistan for personalized Hajj and Umrah packages. Visit our Pakistan office, call us at 03035770363, or email info@umrahagency.pk.">
 <link rel="canonical" href="https://umrahagency.pk/contact-us.html" />
 @section('og_title', 'Contact Us | Umrah Agency Pakistan - Plan Your Spiritual Hajj & Umrah Journey')
-@section('og_description', 'Get in touch with Umrah Agency Pakistan for personalized Hajj and Umrah packages. Visit our Pakistan office, call us at 03251212747, or email info@umrahagency.pk.')
+@section('og_description', 'Get in touch with Umrah Agency Pakistan for personalized Hajj and Umrah packages. Visit our Pakistan office, call us at 03035770363, or email info@umrahagency.pk.')
 @section('og_url', 'https://umrahagency.pk/contact-us.html')
 @endsection
 @section('content')
@@ -32,7 +32,7 @@
                             </div>
                             <div>
                                 <h6 class="font-weight-bold mb-1">Phone Number</h6>
-                                <p class="mb-0"><a href="tel:03251212747" class="text-dark">03251212747</a></p>
+                                <p class="mb-0"><a href="tel:03035770363" class="text-dark">03035770363</a></p>
                             </div>
                         </div>
 

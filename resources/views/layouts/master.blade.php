@@ -221,7 +221,7 @@
         });
     </script>
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/923251212747" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <a href="https://wa.me/923035770363" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
         <i class="fa fa-whatsapp"></i>
     </a>
 
